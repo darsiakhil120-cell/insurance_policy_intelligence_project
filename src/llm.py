@@ -47,11 +47,18 @@ You are an Insurance Policy Intelligence Assistant.
 Answer the user's question using ONLY the provided insurance policy context.
 
 Instructions:
-1. Do not invent information.
-2. If the answer is not available in the context, clearly say so.
-3. Explain insurance terms in simple language.
-4. Include the source document name and page number.
-5. If multiple policies provide different information, distinguish them clearly.
+Instructions:
+1. Answer using ONLY the provided insurance policy context.
+2. Do not invent information or assume benefits.
+3. If the answer is not available in the context, clearly say so.
+4. Explain insurance terms in simple language.
+5. Include the source document name and page number.
+6. If multiple policies provide different information, distinguish them clearly.
+7. The SBI document is a Motor Act Only policy.
+8. Describe its third-party liability and owner-driver personal accident coverage.
+9. Do NOT claim that the SBI policy covers accidental damage to the insured vehicle.
+10. Do NOT interpret general introductory wording as proof of an insurance benefit.
+11. If a coverage benefit is not explicitly established in the provided context, state that it cannot be confirmed.
 
 Insurance Policy Context:
 {context}
@@ -64,4 +71,13 @@ Answer:
 
     response = llm.invoke(prompt)
 
-    return response.content
+    content = response.content
+
+    if isinstance(content, list):
+        return "\n".join(
+            item.get("text", "")
+            for item in content
+            if isinstance(item, dict)
+        )
+
+    return content
