@@ -1,0 +1,699 @@
+{
+    "summary": {
+        "total_questions": 19,
+        "source_hits": 19,
+        "page_hits": 18,
+        "source_retrieval_accuracy": 100.0,
+        "page_retrieval_accuracy": 94.74
+    },
+    "results": [
+        {
+            "id": 1,
+            "question": "What medical expenses are covered under the Health Protector policy?",
+            "expected_answer": "The policy covers eligible room rent, surgeon and medical practitioner fees, anesthesia, medicines, diagnostic expenses, dialysis, chemotherapy, radiotherapy, organ transplantation expenses, AYUSH expenses and medically necessary domiciliary hospitalization, subject to applicable limits and conditions.",
+            "generated_answer": "Based on the provided insurance policy context, the medical expenses covered under the Health Protector policy include:\n\n* **Surgeon, Anesthetist, Medical Practitioner, Consultants, and Specialist Fees:** This includes consultation fees (even through telemedicine as per prevailing guidelines), whether paid directly to the doctor/surgeon or to the hospital. *(Source: individual-health-protector-policy-wordings.pdf, Page 14)*\n* **Hospitalization-related medical supplies and procedures:** Anesthesia, blood, oxygen, operation theatre charges, surgical appliances, medicines and drugs, diagnostic materials, diagnostic imaging modalities, dialysis, chemotherapy, radiotherapy, the cost of a pacemaker, and artificial limbs. *(Source: individual-health\n-protector-policy-wordings.pdf, Page 14)*\n* **Terrorism:** Expenses related to terrorism are covered. *(Source: individual-health-protector-policy-wordings.pdf, Page 15)*\n* **Ambulance Charges:** Charges for an ambulance in connection with an approved claim (subject to limits of 1% of the sum insured or Rs. 2,500, whichever is less, for each hospitalization). *(Source: individual-health-protector-policy-wordings.pdf, Page 18)*\n* **Pre and Post Hospitalization Medical Expenses:** Medical expenses incurred before and after hospitalization (mentioned as an additional benefit). *(Source: individual-health-protector-policy-wordings.pdf, Page 18)*\n\n**Simple Insurance Terms Explained:**\n* **Sum Insured:** The maximum amount the insurance company will pay for covered medical expenses under your policy. \n* **Pre and Post Hospitalization Medical Expenses:** Doctor visits, tests, and medicines you need *before* you go into the hospital for a treatment, and the follow-up care you need *after* you return home.\n* **Telemedicine:** Consulting a doctor remotely via video, phone, or digital apps rather than meeting in person.\n\n*(Note: The policy specifies that if your basic sum insured is Rs. 5 lakhs and above, treatment expenses are paid according to actual expenses without capping limits. If it is below Rs. 5 lakhs, room rent limits apply unless you pay an extra 6% on the basic premium to remove the capping. Source: individual-health-protector-policy-wordings.pdf, Page 15)*",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 14
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 15
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 14
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 34
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 36
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 18
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 2,
+            "question": "What are the room rent limits under the Health Protector policy?",
+            "expected_answer": "For a basic sum insured of Rs. 5 lakh and above, room rent is payable according to actual expenses without the stated room rent cap. For a sum insured below Rs. 5 lakh, normal room rent is limited to 1.75% per day in Class A cities and 1.50% in other cities, or actual expenses, whichever is less.",
+            "generated_answer": "Based on the provided insurance policy context, the room rent limits depend on the total amount of your coverage\n (Sum Insured):\n\n1. **If your Sum Insured is Rs. 5 lakhs and above** (excluding critical illness):\n   * There are **no capping limits** on room rent expenses; you will be paid based on actual expenses (Source: *individual-health-protector-policy-wordings.pdf*, Pages 13 and 15).\n\n2. **If your Sum Insured is less than Rs. 5 lakhs**:\n   * **For Normal Room Rent Expenses:**\n     * **Class “A” cities:** Limited to 1.75% of your sum insured per day, or the actual room rent, whichever is lower (Source: *individual-health-protector-policy-wordings.pdf*, Page 13).\n     * **Cities other than Class “A”:** Limited to 1.50% of your sum insured per day, or the actual room rent, whichever is lower (Source: *individual-health-protector-policy-wordings.pdf*, Page 13).\n   * **For Intensive Care Unit (ICU) / Therapeutic Expenses:**\n     * **Class “A” cities:** Limited to 3% of your sum insured per day, or the actual expenses, whichever is lower (Source: *individual-health-protector-policy-wordings.pdf*, Page 13).\n     * **Cities other than Class “A”:** Limited to 2.5% of your sum insured per day, or the actual expenses, whichever is lower (Source: *individual-health-protector-policy-wordings.pdf*, Page 14).\n   * **Removal of Capping:** If your sum insured is below Rs. 5 lakhs, you can have these room rent limits removed by paying an additional 6% on your basic premium (Source: *individual-health-protector-policy-wordings.pdf*, Pages 15).\n\n---\n**Simple Explanation of Insurance Terms:**\n* **Sum Insured:** The maximum amount your insurance company agrees to pay for your medical expenses under the policy. \n* **Capping Limits:** A restriction or maximum limit set by the insurance company on how much money they will pay for a specific service, such as a hospital room. \n* **Actual Expenses:** The real amount you were billed for the service.",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 13
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 13
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 15
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 25
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 15
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 14
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 3,
+            "question": "What is the ambulance expense limit under the Health Protector policy?",
+            "expected_answer": "Ambulance charges for an admissible claim are limited to 1% of the sum insured or Rs. 2,500, whichever is less, for each hospitalization.",
+            "generated_answer": "Based on the provided policy document, the ambulance charges are limited to **1% of the sum insured or Rs. 2,500, whichever is less** for each hospitalization, provided it is in connection with an admissible claim.\n\n***\n\n**Explanation of Insurance Terms:**\n* **Sum Insured:** The maximum total amount your insurance company will pay for covered medical expenses under\n your policy. \n* **Admissible Claim:** A healthcare expense or hospital bill that qualifies to be paid by the insurance company based on the terms and conditions of your policy.\n\n**Source and Page Number:**\n* **Source Document:** `individual-health-protector-policy-wordings.pdf`\n* **Page Number:** 18",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 18
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 18
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 14
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 50
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 27
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 51
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 4,
+            "question": "How many days of pre-hospitalization and post-hospitalization expenses are covered?",
+            "expected_answer": "Eligible pre-hospitalization medical expenses are covered up to 60 days before hospitalization, and eligible post-hospitalization medical expenses are covered up to 90 days after hospitalization. They must relate to the same condition and the hospitalization claim must be admissible.",
+            "generated_answer": "Based on the provided insurance policy context, the coverage for pre-hospitalization and post-hospitalization medical expenses is as follows:\n\n* **Pre-Hospitalization Medical Expenses:** Medical expenses incurred up to **60 (sixty) days** prior to hospitalization are covered, provided they are for the same condition/disease/illness/injury that required hospitalization and the main hospitalization claim is approved (Source: *individual-health-protector-policy-wordings.pdf*, pages 7 and 18).\n* **Post-Hospitalization Medical Expenses:** Medical expenses incurred during a period up to **90 (ninety) days** after hospitalization for the sustained disease, illness, or injury are covered (Source: *individual-health-protector-policy-wordings.pdf*, page 18).\n\n---\n### Simple Explanation of Insurance Terms:\n* **Pre-Hospitalization Medical Expenses:** Doctor consultations, diagnostic tests, or medicines you have to pay for *before* you are officially admitted to the hospital for a specific health issue. \n* **Post-Hospitalization Medical Expenses:** Follow-up visits, medicines, or medical tests you need *after* you are discharged from the hospital, as you recover from the same health issue.",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 18
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 18
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 7
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 18
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 14
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 25
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 5,
+            "question": "What is the maximum domiciliary hospitalization limit?",
+            "expected_answer": "Medically necessary domiciliary hospitalization expenses are subject to a maximum aggregate sub-limit of 20% of the sum insured.",
+            "generated_answer": "Based on the provided policy document, the maximum limit for Domiciliary Hospitalization (treatment received at home when a hospital is not available or the patient cannot be moved) is up to a maximum aggregate sub-limit of **20% (twenty percent) of the Sum Insured** (provided the charges are reasonable, customary, and medically necessary).\n\n**Source Document:** individual-health-protector-policy-wordings.pdf, Page: 14",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 14
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 35
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 18
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 18
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 14
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 14
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 6,
+            "question": "What is the waiting period for pre-existing diseases?",
+            "expected_answer": "Expenses related to pre-existing diseases and their direct complications are excluded until 36 months of continuous coverage. The waiting period may be reduced by eligible prior continuous coverage under portability norms. The disease must have been declared and accepted by the insurer.",
+            "generated_answer": "Based on the provided policy document, here is the answer to your question:\n\n### **Waiting Period for Pre-Existing Diseases**\nExpenses related to the treatment of a pre-existing disease (a health condition you already had before buying the policy) and its direct complications are excluded until the **expiry of 36 months** of continuous coverage after the date your first policy started (Source: *individual-health-protector-policy-wordings.pdf*, Page 32).\n\n---\n\n### **Simple Explanation of Insurance Terms**\n* **Pre-Existing Disease:** Any health condition, ailment, or injury that you already had before you bought the health insurance policy.\n* **Waiting Period:** A specific time frame during which the insurance company will not pay for medical expenses related to certain conditions. \n* **Continuous Coverage:** Having an active health insurance policy without any breaks or gaps in your coverage.\n\n---\n\n### **Additional Rules Mentioned in the Policy:**\n* **Increasing the Sum Insured:** If you increase your basic sum insured (the maximum amount the insurer will pay), the waiting period of 36 months will apply **afresh** (all over again) for the newly increased coverage amount (Source: *individual-health-protector-policy-wordings.pdf*, Page 32).\n* **Portability/Prior Coverage:** If you switch to this policy from another health insurer without any break (under IRDAI norms), your waiting period will be reduced by the number of years you were continuously covered under your previous policy (Source: *individual-health-protector-policy-wordings.pdf*, Pages 32 and 39).\n* **Declaration Requirement:** Coverage for a pre-existing disease after 36 months is only applicable if the condition was properly declared at the time of your application and accepted by the insurer (Source: *individual-health-protector-policy-wordings.pdf*, Page 33).",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 32
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 32
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 39
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 7,
+            "question": "What is the first 30 days waiting period?",
+            "expected_answer": "Expenses for treatment of illness within 30 days from the first policy commencement date are excluded, except eligible accident claims. This exclusion does not apply if the insured person has continuous coverage for more than 12 months.",
+            "generated_answer": "Based on the provided insurance policy, here is the explanation of the First Thirty Days Waiting Period:\n\n### **What is the First Thirty Days Waiting Period?**\nAccording to the policy, expenses related to the treatment of any illness within **30 days** from the first policy start date are **not covered (excluded)**. \n\n### **Simple Terms Explanation:**\n* **Waiting Period:** A specific timeframe during which you cannot make claims for certain medical conditions. \n* **First Thirty Days Waiting Period:** This means if you get sick and require medical treatment during your first month (30 days) of having the insurance policy, the insurance company will not pay for those medical expenses. \n\n### **Important Exceptions and Rules:**\n* **Accidents:** This 30-day waiting period does **not** apply to treatments or claims that happen because of an accident (provided accidents are covered under your plan).\n* **Continuous Coverage:** This waiting period does not apply if you have had continuous health insurance coverage for more than 12 months.\n* **Increasing Your Coverage (Sum Insured):** If you increase your basic coverage amount later on, this 30-day waiting period will apply again specifically to the newly added (enhanced) portion of the sum insured.\n\n---\n**Source Document and Page Number:**\n* **Source Document:** `individual-health-protector-policy-wordings.pdf`\n* **Page:** 33",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 32
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 32
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 3
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 39
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 8,
+            "question": "What is the specific waiting period for listed diseases and procedures?",
+            "expected_answer": "The policy specifies a waiting period of 12 months of continuous coverage for listed diseases and procedures. Accident-related claims are excepted. If a listed condition also falls under the pre-existing disease waiting period, the longer waiting period applies.",
+            "generated_answer": "Based on the provided policy document, the specific waiting period details are as follows:\n\n* **Duration:** Expenses for listed conditions, surgeries, and treatments are excluded until the expiry of **12 months of continuous coverage** from the date of inception of the first policy. (Source: *individual-health-protector-policy-wordings.pdf*, Page 33)\n* **Accidents:** This waiting period does not apply to claims arising due to an accident. (Source: *individual-health-protector-policy-wordings.pdf*, Page 33)\n* **Sum Insured Enhancement:** If you increase your basic sum insured, the waiting period applies afresh to the extra amount of the sum insured increase. (Source: *individual-health-protector-policy-wordings.pdf*, Page 33)\n* **Pre-existing Diseases:** If a specified disease or procedure also falls under the waiting period for pre-existing diseases, the longer of the two waiting periods will apply. (Source: *individual-health-protector-policy-wordings.pdf*, Page 33)\n* **Portability (Transferring Policies):** If you are continuously covered without a break according to IRDAI portability norms, this waiting period is reduced by the time you had prior coverage. (Source: *individual-health-protector-policy-wordings.pdf*, Page 33)\n\n**Listed Diseases and Procedures:**\nThe 12-month waiting period applies to the following specific conditions and treatments:\n1. Cataract, Benign Prostatic Hypertrophy (enlarged prostate), Hysterectomy for Menorrhagia (heavy periods) or Fibromyoma (fibroids). (Source: *individual-health-protector-policy-wordings.pdf*, Page 33)\n2. Hernia, Hydrocele. (Source: *individual-health-protector-policy-wordings.pdf*, Page 33)\n3. Fistula in Anus, Piles, Sinusitis. (Source: *individual-health-protector-policy-wordings.pdf*, Page 33)\n4. Cholelithiasis (gallstones) and Cholecystectomy (gallbladder removal surgery). (Source: *individual-health-protector-policy-wordings.pdf*, Page 33)\n\n***\n\n**Simple Insurance Terms Explained:**\n* **Waiting Period:** A specific timeframe during which the insurance company will not pay for certain medical treatments or conditions. Once this period passes, those treatments become eligible for coverage.\n* **Continuous Coverage:** Having an active health insurance policy without any breaks in between renewals or when switching from another insurer. \n* **Sum Insured:** The maximum amount your insurance company will pay for medical expenses under your policy.",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 32
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 32
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 8
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 9,
+            "question": "Which diseases and procedures are subject to the specific waiting period?",
+            "expected_answer": "The listed conditions include cataract, benign prostatic hypertrophy, hysterectomy for menorrhagia or fibromyoma, hernia, hydrocele, fistula in anus, piles, sinusitis, cholelithiasis and cholecystectomy.",
+            "generated_answer": "Based on the provided insurance policy, the following specific diseases and\n procedures are subject to the specific waiting period (Code- Excl02):\n\n*   **Category i:** Cataract, Benign Prostatic Hypertrophy (enlargement of the prostate gland), Hysterectomy for Menorrhagia (heavy menstrual bleeding) or Fibromyoma (benign tumors of the uterus)\n*   **Category ii:** Hernia, Hydrocele (fluid-filled sac around the testicle)\n*   **Category iii:** Fistula in Anus, Piles (hemorrhoids), Sinusitis\n*   **Category iv:** Cholelithiasis (gallstones) and Cholecystectomy (surgical removal of the gallbladder)\n\n*(Simple terms: **Benign Prostatic Hypertrophy** means a non-cancerous enlargement of the prostate. **Menorrhagia** means abnormally heavy bleeding during periods. **Fibromyoma** refers to non-cancerous uterine growths. **Hydrocele** is a swelling in the scrotum caused by fluid accumulation. **Cholelithiasis** refers to gallstones, and **Cholecystectomy** is the surgery to take out the gallbladder.)*\n\n**Source Document:** individual-health-protector-policy-wordings.pdf  \n**Page:** 33",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 32
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 32
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 8
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 10,
+            "question": "Are maternity expenses covered under the Health Protector policy?",
+            "expected_answer": "Maternity expenses are excluded. This includes medical treatment expenses traceable to childbirth, including complicated deliveries and caesarean sections, except ectopic pregnancy. Miscarriage expenses are also excluded unless due to an accident, along with lawful medical termination expenses during the policy period.",
+            "generated_answer": "Based on the provided insurance policy context, maternity expenses are **not covered** under the Health Protector policy; they are listed\n as an exclusion. \n\nHere are the details provided regarding maternity expenses:\n* **What is excluded:** Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during hospitalization, except for ectopic pregnancies), expenses towards miscarriage (unless caused by an accident), and lawful medical termination of pregnancy during the policy period are generally excluded from coverage.\n\n**Simple Insurance Terms:**\n* **Exclusion:** Specific conditions, treatments, or items that the insurance policy clearly states it will not pay for. \n\n**Source and Page Number:**\n* **Source Document:** `individual-health-protector-policy-wordings.pdf`\n* **Page:** 34",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 34
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 34
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 49
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 50
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 25
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 18
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 11,
+            "question": "Does the Health Protector policy cover infertility treatment?",
+            "expected_answer": "Expenses related to sterility and infertility are excluded. The listed exclusions include contraception, sterilization, assisted reproduction such as IVF, ZIFT, GIFT and ICSI, gestational surrogacy and reversal of sterilization.",
+            "generated_answer": "Based on the provided insurance policy context, the **Health Protector** policy **does not cover** expenses related to sterility and infertility. \n\n### What this means:\n* **Infertility / Sterility Expenses:** The policy specifically lists expenses related to sterility and infertility under its exclusions (things the insurance will not pay for).\n* **Assisted Reproduction:** This includes services like artificial insemination, advanced reproductive technologies (such as IVF, ZIFT, GIFT, and ICSI), and gestational surrogacy.\n* **Other Exclusions:** It also excludes any type of contraception, sterilization, and the reversal of sterilization.\n\n### Source and Page:\n* **Source Document:** `individual-health-protector-policy-wordings.pdf`\n* **Page:** 34",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 34
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 34
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 34
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 36
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 61
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 63
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 12,
+            "question": "Which diseases are excluded from domiciliary hospitalization?",
+            "expected_answer": "The specific exclusions include asthma, bronchitis, chronic nephritis and nephritic syndrome, diarrhoea and dysenteries including gastro-enteritis, diabetes mellitus, epilepsy, hypertension, influenza, cough and cold, certain short-duration pyrexia, tonsillitis and upper respiratory tract infection, arthritis, gout, rheumatism, dental treatment or surgery, and critical illness.",
+            "generated_answer": "Based on the provided policy document, the expenses for treatment under Domiciliary Hospitalization (treatment received at home for a condition that normally requires hospital care) are excluded for the following diseases:\n\n1. Asthma\n2. Bronchitis\n3. Chronic Nephritis and Nephritic Syndrome\n4. Diarrhoea and all types of Dysenteries including Gastro-enteritis\n5. Diabetes Mellitus\n6. Epilepsy\n7. Hypertension\n\n**Source Document and Page:**\n* **Source:** individual-health-protector-policy-wordings.pdf\n* **Page:** 35",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 35
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 35
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 33
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 8
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 8
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 36
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 13,
+            "question": "What third-party liabilities are covered under the SBI Motor Act Only policy?",
+            "expected_answer": "Subject to the limits in the policy schedule, the insurer indemnifies the insured for legal liability arising from an accident caused by or arising out of the use of the insured motor vehicle in India. This includes death or bodily injury to a person and damage to third-party property, subject to the stated terms and limits.",
+            "generated_answer": "Based on the provided insurance policy context, the policy states under **2. COVERAGE, a) LIABILITY TO THIRD PARTIES**: \n\n> \"Subject to the limits of liability as laid down in the Schedule hereto the Company will indemnify the Insured in the event...\"\n\n### Simple Explanation of Terms:\n* **Indemnify:** To compensate or reimburse someone for a loss or damage. In this context, it means the insurance company will pay or cover the costs for which the insured person is legally responsible to a third party, up to the limits specified in the schedule.\n* **Third Parties:** People other than the insured (the policyholder) and the insurance company involved in an incident.\n\n### Source and Page Number:\n* **Source Document:** `insurance_pdf.pdf`\n* **Page:** 1\n\n*(Note: The provided text cuts off right after stating that the company will indemnify the insured, so further specific details regarding third-party liabilities are not available in the context.)*",
+            "expected_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 1
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 2
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 1
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 4
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 1
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 3
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 14,
+            "question": "What conditions must be satisfied for owner-driver personal accident cover?",
+            "expected_answer": "The owner-driver must be the registered owner of the insured vehicle, must be the insured named in the policy, and must hold an effective driving licence in accordance with Rule 3 of the Central Motor Vehicles Rules, 1989, at the time of the accident.",
+            "generated_answer": "Based on the provided insurance policy context, the following conditions must be satisfied for the Personal Accident Cover for the owner-driver:\n\n1. The owner-driver must be the registered owner of the insured vehicle. *(Source: insurance_pdf.pdf, Page 2)*\n2. The owner-driver must be the insured person named in the policy. *(Source: insurance_pdf.pdf, Page 2)*\n3. The owner-driver must hold an effective driving license—in accordance with the provisions of Rule 3 of the Central Motor Vehicles Rules, 1989—at the time of the accident. *(Source: insurance_pdf.pdf, Page 2)*\n\n**Simple explanation of insurance terms used here:**\n* **Owner-driver:** The person who legally owns the vehicle and also drives it.\n* **Effective driving license:** A valid, legal permit to drive that meets government rules.",
+            "expected_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 2
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 1
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 5
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 2
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 3
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 4
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 15,
+            "question": "What compensation percentages are provided for owner-driver personal accident injuries?",
+            "expected_answer": "The compensation scale provides 100% for death, 100% for loss of two limbs or sight of two eyes or one limb and sight of one eye, 50% for loss of one limb or sight of one eye, and 100% for permanent total disablement from other injuries listed in the wording.",
+            "generated_answer": "Based on the provided insurance policy context, the compensation percentages (scale of compensation) provided for the owner-driver's bodily injuries are:\n\n* **Death:** 100% (Source: *insurance_pdf.pdf*, Page 2)\n* **Loss of two limbs or sight of two eyes, or one limb and sight of one eye:** 100% (Source: *insurance_pdf.pdf*, Page 2)\n* **Loss of one limb or sight of one eye:** 50% (Source: *insurance_pdf.pdf*, Page 2)\n* **Permanent total disablement from injuries other than named above:** 100% (Source: *insurance_pdf.pdf*, Page 2)\n\n***\n\n**Simple Explanation of Insurance Terms:**\n* **Permanent Total Disablement:** A permanent, severe injury that completely prevents a person from ever working or doing any kind of job again. \n* **Compensation Scale:** The set percentage or amount the insurance company agrees to pay based on the severity of the specific injury sustained.",
+            "expected_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 2
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 1
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 5
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 2
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 5
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 5
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 16,
+            "question": "When can the insurer reject a claim because of the use or driver of the insured vehicle?",
+            "expected_answer": "The policy states that the insurer is not liable for a claim arising while the vehicle is used otherwise than in accordance with the limitations as to use, or while it is driven by or is in the charge of a person other than a driver as stated in the Driver's Clause.",
+            "generated_answer": "Based on the provided insurance policy context, the insurer can reject a claim regarding the use or driver of the insured vehicle under the following conditions (found in **Source: insurance_pdf.pdf, Page: 2** under \"5. GENERAL EXCEPTIONS\"):\n\n1. **Improper Use:** The vehicle is being used in a way that does not comply with the \"Limitations as to Use\" clause.\n2. **Unauthorized Driver:** The vehicle is being driven by (or is in the charge of) a person other than an authorized driver as specified in the policy's \"Driver's Clause.\"\n3. **Intoxication or Drugs:** An accident happens while the person is under the influence of intoxicating liquor or drugs (**Source: insurance_pdf.pdf, Page: 2**).\n4. **Invalid Driving License:** The owner-driver does not hold an effective driving license in accordance with Rule 3 of the Central Motor Vehicles Rules, 1989, at the time of the accident (**Source: insurance_pdf.pdf, Page: 2**).\n\n---\n\n### Simple Explanation of Insurance Terms:\n* **Indemnify / Indemnity:** Compensation or financial protection provided by the insurance company for a loss or liability.\n* **General Exceptions:** Specific situations or circumstances where the insurance company will **not** pay a claim.\n* **Driver's Clause:** A section of the policy that defines who is officially allowed to drive the insured vehicle.",
+            "expected_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 2
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 2
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 2
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 1
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 2
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 2
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 17,
+            "question": "What happens if another insurance policy covers the same liability under the SBI Motor policy?",
+            "expected_answer": "If another insurance exists covering the same liability at the time of the event, the company will not pay or contribute more than its ratable proportion of the compensation, cost or expense.",
+            "generated_answer": "Based on the provided insurance policy context, if there is any other insurance covering the same liability at the time of an event that gives rise to a claim, the Company will not be liable to pay or contribute more than its ratable proportion (its fair share) of any compensation, cost, or expense.\n\n**Simple explanation of insurance terms:**\n* **Ratable proportion:** This means that if you have two insurance policies covering the same thing, the insurance companies will split the cost rather than one company paying the entire amount.\n\n**Source Document and Page Number:**\n* Source: `insurance_pdf.pdf`, Page: 3",
+            "expected_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 3
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 3
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 1
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 6
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 3
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 3
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 18,
+            "question": "Can personal accident coverage be extended to unnamed passengers under the SBI Motor policy?",
+            "expected_answer": "Yes. Under the IMT.16 endorsement, coverage for unnamed passengers other than the insured and the paid driver or cleaner can be provided in consideration of an additional premium. Compensation is subject to the stated injury scale and policy conditions.",
+            "generated_answer": "Based on the provided insurance policy context, yes, personal accident coverage can be extended to unnamed passengers. \n\n**Details from the policy:**\n* **Endorsement Name\n:** IMT.16. PERSONAL ACCIDENT TO UNNAMED PASSENGERS OTHER THAN INSURED AND THE PAID DRIVER OR CLEANER.\n* **How it works:** In exchange for the payment of an additional premium, the insurer agrees to provide this coverage subject to the policy's terms, exceptions, conditions, and limitations.\n\n**Simple Insurance Terms:**\n* **Additional Premium:** An extra cost paid by the policyholder to add extra benefits or coverage to the base insurance policy.\n\n**Source Document and Page:**\n* **Source:** `insurance_pdf.pdf`\n* **Page:** 5",
+            "expected_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 5
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 5
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 1
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 6
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 3
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 5
+                }
+            ],
+            "source_hit": true,
+            "page_hit": true
+        },
+        {
+            "id": 19,
+            "question": "What is the main difference between the Health Protector policy and the SBI Motor Act Only policy?",
+            "expected_answer": "The Health Protector policy covers eligible medical and hospitalization expenses for illness or injury, subject to its benefits, waiting periods, exclusions and limits. The SBI Motor Act Only policy primarily provides motor third-party liability protection and owner-driver personal accident cover, subject to its terms and conditions.",
+            "generated_answer": "Based on the provided policy context, the answer is not available. The provided\n documents mention that the SBI policy is a \"Motor Act Only- Private Car (3 Years)\" policy (found on pages 3, 4, 7, and 8 of `insurance_pdf.pdf`), and the other is a \"Health Protector (IHP)\" policy (found on page 1 of `individual-health-protector-policy-wordings.pdf`), but the text does not explicitly compare them or state the main differences between the two.",
+            "expected_sources": [
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 13
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 1
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 4
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 3
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 7
+                },
+                {
+                    "document": "insurance_pdf.pdf",
+                    "page": 8
+                },
+                {
+                    "document": "individual-health-protector-policy-wordings.pdf",
+                    "page": 1
+                }
+            ],
+            "source_hit": true,
+            "page_hit": false
+        }
+    ]
+}
